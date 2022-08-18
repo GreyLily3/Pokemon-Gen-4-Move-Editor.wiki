@@ -7,6 +7,8 @@ DP =       0xCBB200
 Platinum = 0x3CAE800 or 0x3F40A00
 
 
+***
+
 
 text bank indexes:
 
